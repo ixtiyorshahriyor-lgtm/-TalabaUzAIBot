@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+talabaai.db
+media/
+venv/
+.venv/
+logs/*.log
+dist/
+build/

@@ -1,0 +1,28 @@
+2026-06-11 13:42:52,494 [INFO] database.db — Default services seeded.
+2026-06-11 13:42:52,495 [INFO] database.db — Database connected: talabaai.db
+2026-06-11 13:42:52,594 [INFO] bot — Bot started: @TalabaUzAIBot
+2026-06-11 13:42:52,595 [INFO] aiogram.dispatcher — Start polling
+2026-06-11 13:42:52,691 [INFO] aiogram.dispatcher — Run polling for bot @TalabaUzAIBot id=8920308819 - 'TalabaAI'
+2026-06-11 13:43:02,239 [INFO] aiogram.dispatcher — Polling stopped
+2026-06-11 13:43:02,245 [INFO] bot — Bot stopped.
+2026-06-11 13:43:02,503 [INFO] aiogram.dispatcher — Polling stopped for bot @TalabaUzAIBot id=8920308819 - 'TalabaAI'
+2026-06-11 13:44:47,190 [INFO] database.db — Database connected: talabaai.db
+2026-06-11 13:44:47,293 [INFO] bot — Bot started: @TalabaUzAIBot
+2026-06-11 13:44:47,295 [INFO] aiogram.dispatcher — Start polling
+2026-06-11 13:44:47,397 [INFO] aiogram.dispatcher — Run polling for bot @TalabaUzAIBot id=8920308819 - 'TalabaAI'
+2026-06-11 13:44:52,686 [INFO] aiogram.event — Update id=46621602 is handled. Duration 405 ms by bot id=8920308819
+2026-06-11 13:45:21,544 [INFO] aiogram.dispatcher — Polling stopped
+2026-06-11 13:45:21,544 [INFO] bot — Bot stopped.
+2026-06-11 13:45:21,805 [INFO] aiogram.dispatcher — Polling stopped for bot @TalabaUzAIBot id=8920308819 - 'TalabaAI'
+2026-06-11 13:45:33,878 [INFO] database.db — Database connected: talabaai.db
+2026-06-11 13:45:33,982 [INFO] bot — Bot started: @TalabaUzAIBot
+2026-06-11 13:45:33,982 [INFO] aiogram.dispatcher — Start polling
+2026-06-11 13:45:34,083 [INFO] aiogram.dispatcher — Run polling for bot @TalabaUzAIBot id=8920308819 - 'TalabaAI'
+2026-06-11 13:45:37,480 [INFO] aiogram.event — Update id=46621603 is handled. Duration 359 ms by bot id=8920308819
+2026-06-11 13:45:40,805 [INFO] aiogram.event — Update id=46621604 is handled. Duration 125 ms by bot id=8920308819
+2026-06-11 13:45:46,749 [INFO] aiogram.event — Update id=46621605 is handled. Duration 155 ms by bot id=8920308819
+2026-06-11 13:45:48,466 [INFO] aiogram.event — Update id=46621606 is handled. Duration 204 ms by bot id=8920308819
+2026-06-11 13:45:52,317 [INFO] aiogram.event — Update id=46621607 is handled. Duration 250 ms by bot id=8920308819
+2026-06-11 13:46:03,279 [INFO] aiogram.event — Update id=46621608 is handled. Duration 141 ms by bot id=8920308819
+2026-06-11 13:46:05,096 [INFO] aiogram.event — Update id=46621609 is handled. Duration 250 ms by bot id=8920308819
+2026-06-11 13:46:08,310 [INFO] aiogram.event — Update id=46621610 is handled. Duration 483 ms by bot id=8920308819
